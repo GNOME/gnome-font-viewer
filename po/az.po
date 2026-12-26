@@ -4,33 +4,29 @@
 # Vasif Ismailoglu MD <azerb_linux@hotmail.com>, 2000.
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
 # Metin Amiroff <metin@karegen.com>, 2004.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-utils.HEAD.az\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-font-viewer/"
-"issues/\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-font-viewer/issues/\n"
 "POT-Creation-Date: 2026-03-22 12:23+0000\n"
-"PO-Revision-Date: 2026-11-11 15:14+0400\n"
-"Last-Translator: Metin Amiroff <metin@karegen.com>\n"
-"Language-Team: Azerbaijani <translation-team-az@lists.sourceforge.net>\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.font-viewer.desktop.in.in:2
-#: data/org.gnome.font-viewer.metainfo.xml.in:6 src/font-view-application.c:124
-#: src/font-view-application.c:150
+#: data/org.gnome.font-viewer.desktop.in.in:2 data/org.gnome.font-viewer.metainfo.xml.in:6 src/font-view-application.c:124 src/font-view-application.c:150
 msgid "Fonts"
 msgstr "Şriftlər"
 
-#: data/org.gnome.font-viewer.desktop.in.in:3
-#: data/org.gnome.font-viewer.metainfo.xml.in:7
+#: data/org.gnome.font-viewer.desktop.in.in:3 data/org.gnome.font-viewer.metainfo.xml.in:7
 msgid "View fonts on your system"
-msgstr ""
+msgstr "Sisteminizdəki şriftlərə baxın"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.font-viewer.desktop.in.in:5
@@ -38,30 +34,15 @@ msgid "fonts;fontface;"
 msgstr "fonts;fontface;şriftlər;üzü;"
 
 #: data/org.gnome.font-viewer.metainfo.xml.in:9
-msgid ""
-"Fonts shows you the fonts installed on your computer for your use as "
-"thumbnails. Selecting any thumbnails shows the full view of how the font "
-"would look under various sizes."
-msgstr ""
-"Şriftlər miniatür kimi istifadə etmək üçün kompüterinizdə quraşdırılmış "
-"şriftləri göstərir. İstənilən miniatürün seçilməsi şriftin müxtəlif "
-"ölçülərdə necə görünəcəyinin tam görünüşünü göstərir."
+msgid "Fonts shows you the fonts installed on your computer for your use as thumbnails. Selecting any thumbnails shows the full view of how the font would look under various sizes."
+msgstr "Şriftlər miniatür kimi istifadə etmək üçün kompüterinizdə quraşdırılmış şriftləri göstərir. İstənilən miniatürün seçilməsi şriftin müxtəlif ölçülərdə necə görünəcəyinin tam görünüşünü göstərir."
 
 #: data/org.gnome.font-viewer.metainfo.xml.in:15
-msgid ""
-"Fonts also supports installing new font files downloaded in the .ttf and "
-"other formats. Fonts may be installed only for your use or made available to "
-"all users on the computer."
-msgstr ""
-"Şriftlər, həmçinin .ttf və digər formatlarda endirilmiş yeni şrift "
-"fayllarının quraşdırılmasını dəstəkləyir. Şriftlər yalnız sizin istifadəniz "
-"üçün quraşdırıla və ya kompüterdə bütün istifadəçilər üçün əlçatan edilə "
-"bilər."
+msgid "Fonts also supports installing new font files downloaded in the .ttf and other formats. Fonts may be installed only for your use or made available to all users on the computer."
+msgstr "Şriftlər, həmçinin .ttf və digər formatlarda endirilmiş yeni şrift fayllarının quraşdırılmasını dəstəkləyir. Şriftlər yalnız sizin istifadəniz üçün quraşdırıla və ya kompüterdə bütün istifadəçilər üçün əlçatan edilə bilər."
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.font-viewer.metainfo.xml.in:22
-#: data/org.gnome.font-viewer.metainfo.xml.in:24
-#: src/font-view-application.c:126
+#: data/org.gnome.font-viewer.metainfo.xml.in:22 data/org.gnome.font-viewer.metainfo.xml.in:24 src/font-view-application.c:126
 msgid "The GNOME Project"
 msgstr "GNOME layihəsi"
 
@@ -71,7 +52,7 @@ msgstr "Əsas pəncərə"
 
 #: data/org.gnome.font-viewer.metainfo.xml.in:39
 msgid "Font Preview"
-msgstr "Şrift önbaxışı"
+msgstr "Şrift önizləməsi"
 
 #: data/org.gnome.font-viewer.metainfo.xml.in:43
 msgid "Font Search"
@@ -79,7 +60,7 @@ msgstr "Şrift axtarışı"
 
 #: src/font-thumbnailer.c:181
 msgid "Text to thumbnail (default: Aa)"
-msgstr "Mətndən miniatürə (varsayılan: Aa)"
+msgstr "Miniatürdə göstəriləcək mətn (standart: Aa)"
 
 #: src/font-thumbnailer.c:181
 msgid "TEXT"
@@ -87,7 +68,7 @@ msgstr "MƏTN"
 
 #: src/font-thumbnailer.c:183
 msgid "Thumbnail size (default: 128)"
-msgstr "Miniatür ölçüsü (varsayılan: 128)"
+msgstr "Miniatür ölçüsü (standart: 128)"
 
 #: src/font-thumbnailer.c:183
 msgid "SIZE"
@@ -95,17 +76,17 @@ msgstr "ÖLÇÜ"
 
 #: src/font-thumbnailer.c:185
 msgid "FONT-FILE OUTPUT-FILE"
-msgstr "ŞRİFT-FAYLI ÇıXıŞ-FAYLı"
+msgstr "ŞRİFT-FAYLI ÇIXIŞ-FAYLI"
 
 #: src/font-view-application.c:79 src/font-view-window.c:695
 msgid "Could Not Display Font"
-msgstr "Şrift göstərilə bilmir"
+msgstr "Şrifti göstərmək mümkün olmadı"
 
 #: src/font-view-application.c:129
 msgid "translator-credits"
 msgstr ""
-"translator-credits\n"
-"Nicat Xalid <nicat.m@pm.me>"
+"Nicat Xalid <nicat.m@pm.me>\n"
+"Ramal Rahimov <jhonaluman@gmail.com>"
 
 #: src/font-view-window.c:95
 msgid "Failed"
@@ -127,11 +108,10 @@ msgstr "_Quraşdır"
 #. * a 'font variation axis'. The %s gets replaced with the name
 #. * of the axis, for example 'Width'. The three %g get replaced
 #. * with the minimum, maximum and default values for the axis.
-#.
 #: src/font-view-window.c:197
 #, c-format
 msgid "%s %g — %g, default %g"
-msgstr "%s %g — %g, varsayılan %g"
+msgstr "%s %g — %g, standart %g"
 
 #: src/font-view-window.c:252
 #, c-format
@@ -151,11 +131,11 @@ msgstr "Ad"
 
 #: src/font-view-window.c:322
 msgid "Location"
-msgstr "Məkan"
+msgstr "Yer"
 
 #: src/font-view-window.c:325
 msgid "Style"
-msgstr "ÜSLUB"
+msgstr "Üslub"
 
 #: src/font-view-window.c:335
 msgid "Type"
@@ -171,7 +151,7 @@ msgstr "Müəllif hüquqları"
 
 #: src/font-view-window.c:409
 msgid "Description"
-msgstr "Təfərrüat"
+msgstr "Təsvir"
 
 #: src/font-view-window.c:413
 msgid "Manufacturer"
@@ -187,11 +167,11 @@ msgstr "Lisenziya"
 
 #: src/font-view-window.c:446
 msgid "Glyph Count"
-msgstr "Qlif sayı"
+msgstr "Qliflərin sayı"
 
 #: src/font-view-window.c:448
 msgid "Color Glyphs"
-msgstr "Rəng qlifləri"
+msgstr "Rəngli qliflər"
 
 #: src/font-view-window.c:449
 msgid "yes"
@@ -203,19 +183,19 @@ msgstr "yox"
 
 #: src/font-view-window.c:453
 msgid "Layout Features"
-msgstr "Düzüm özəllikləri"
+msgstr "Düzülüş xüsusiyyətləri"
 
 #: src/font-view-window.c:459
 msgid "Variation Axes"
-msgstr ""
+msgstr "Variasiya oxları"
 
 #: src/font-view-window.c:466
 msgid "Named Styles"
-msgstr "Adlı üslublar"
+msgstr "Adlandırılmış üslublar"
 
 #: src/font-view-window.c:509 src/font-view-window.c:612
 msgid "Could Not Install Font"
-msgstr "Şrift quraşdırıla bilmir"
+msgstr "Şrifti quraşdırmaq mümkün olmadı"
 
 #: src/font-view-window.ui:33
 msgid "All Fonts"
@@ -223,7 +203,7 @@ msgstr "Bütün şriftlər"
 
 #: src/font-view-window.ui:44
 msgid "Search fonts"
-msgstr "Şrift axtar"
+msgstr "Şriftləri axtar"
 
 #: src/font-view-window.ui:54
 msgid "About Fonts"
@@ -231,11 +211,11 @@ msgstr "Şriftlər haqqında"
 
 #: src/font-view-window.ui:176
 msgid "Install Font"
-msgstr "Şrift quraşdır"
+msgstr "Şrifti quraşdır"
 
 #: src/font-view-window.ui:181
 msgid "I_nfo"
-msgstr "_Təfərrüat"
+msgstr "_Məlumat"
 
 #: src/font-view-window.ui:183
 msgid "Font Details"
@@ -247,211 +227,211 @@ msgstr "_Bağla"
 
 #: src/main.c:37
 msgid "GNOME Fonts"
-msgstr "GNOME Şriftlər"
+msgstr "GNOME Şriftləri"
 
 #: src/main.c:44
 msgid "Show the application's version"
-msgstr ""
+msgstr "Tətbiqin versiyasını göstər"
 
 #: src/open-type-layout.h:13
 msgctxt "OpenType layout"
 msgid "Access All Alternates"
-msgstr ""
+msgstr "Bütün alternativlərə çıxış"
 
 #: src/open-type-layout.h:14
 msgctxt "OpenType layout"
 msgid "Above-base Forms"
-msgstr ""
+msgstr "Əsasın üstündəki formalar"
 
 #: src/open-type-layout.h:15
 msgctxt "OpenType layout"
 msgid "Above-base Mark Positioning"
-msgstr ""
+msgstr "Əsasın üstündə işarə yerləşdirməsi"
 
 #: src/open-type-layout.h:16
 msgctxt "OpenType layout"
 msgid "Above-base Substitutions"
-msgstr ""
+msgstr "Əsasın üstündəki əvəzləmələr"
 
 #: src/open-type-layout.h:17
 msgctxt "OpenType layout"
 msgid "Alternative Fractions"
-msgstr "Alternativ fraksiyalar"
+msgstr "Alternativ kəsrlər"
 
 #: src/open-type-layout.h:18
 msgctxt "OpenType layout"
 msgid "Akhands"
-msgstr ""
+msgstr "Akhandlar"
 
 #: src/open-type-layout.h:19
 msgctxt "OpenType layout"
 msgid "Below-base Forms"
-msgstr ""
+msgstr "Əsasın altındakı formalar"
 
 #: src/open-type-layout.h:20
 msgctxt "OpenType layout"
 msgid "Below-base Mark Positioning"
-msgstr ""
+msgstr "Əsasın altında işarə yerləşdirməsi"
 
 #: src/open-type-layout.h:21
 msgctxt "OpenType layout"
 msgid "Below-base Substitutions"
-msgstr ""
+msgstr "Əsasın altındakı əvəzləmələr"
 
 #: src/open-type-layout.h:22
 msgctxt "OpenType layout"
 msgid "Contextual Alternates"
-msgstr ""
+msgstr "Kontekstdən asılı alternativlər"
 
 #: src/open-type-layout.h:23
 msgctxt "OpenType layout"
 msgid "Case-Sensitive Forms"
-msgstr ""
+msgstr "Registrə həssas formalar"
 
 #: src/open-type-layout.h:24
 msgctxt "OpenType layout"
 msgid "Glyph Composition / Decomposition"
-msgstr ""
+msgstr "Qlifin yığılması / parçalanması"
 
 #: src/open-type-layout.h:25
 msgctxt "OpenType layout"
 msgid "Conjunct Form After Ro"
-msgstr ""
+msgstr "Ro-dan sonrakı birləşmə forması"
 
 #: src/open-type-layout.h:26
 msgctxt "OpenType layout"
 msgid "Conjunct Forms"
-msgstr ""
+msgstr "Birləşmə formaları"
 
 #: src/open-type-layout.h:27
 msgctxt "OpenType layout"
 msgid "Contextual Ligatures"
-msgstr ""
+msgstr "Kontekstdən asılı liqaturalar"
 
 #: src/open-type-layout.h:28
 msgctxt "OpenType layout"
 msgid "Centered CJK Punctuation"
-msgstr ""
+msgstr "Mərkəzlənmiş CJK durğu işarələri"
 
 #: src/open-type-layout.h:29
 msgctxt "OpenType layout"
 msgid "Capital Spacing"
-msgstr ""
+msgstr "Böyük hərf aralığı"
 
 #: src/open-type-layout.h:30
 msgctxt "OpenType layout"
 msgid "Contextual Swash"
-msgstr ""
+msgstr "Kontekstdən asılı bəzəkli formalar"
 
 #: src/open-type-layout.h:31
 msgctxt "OpenType layout"
 msgid "Cursive Positioning"
-msgstr ""
+msgstr "Kursiv yerləşdirmə"
 
 #: src/open-type-layout.h:32
 msgctxt "OpenType layout"
 msgid "Petite Capitals From Capitals"
-msgstr ""
+msgstr "Böyük hərflərdən kiçik kapitellər"
 
 #: src/open-type-layout.h:33
 msgctxt "OpenType layout"
 msgid "Small Capitals From Capitals"
-msgstr ""
+msgstr "Böyük hərflərdən kapitellər"
 
 #: src/open-type-layout.h:34
 msgctxt "OpenType layout"
 msgid "Character Variation 1"
-msgstr ""
+msgstr "Simvol variasiyası 1"
 
 #: src/open-type-layout.h:35
 msgctxt "OpenType layout"
 msgid "Character Variation 2"
-msgstr ""
+msgstr "Simvol variasiyası 2"
 
 #: src/open-type-layout.h:36
 msgctxt "OpenType layout"
 msgid "Character Variation 3"
-msgstr ""
+msgstr "Simvol variasiyası 3"
 
 #: src/open-type-layout.h:37
 msgctxt "OpenType layout"
 msgid "Character Variation 4"
-msgstr ""
+msgstr "Simvol variasiyası 4"
 
 #: src/open-type-layout.h:38
 msgctxt "OpenType layout"
 msgid "Character Variation 5"
-msgstr ""
+msgstr "Simvol variasiyası 5"
 
 #: src/open-type-layout.h:39
 msgctxt "OpenType layout"
 msgid "Character Variation 6"
-msgstr ""
+msgstr "Simvol variasiyası 6"
 
 #: src/open-type-layout.h:40
 msgctxt "OpenType layout"
 msgid "Character Variation 7"
-msgstr ""
+msgstr "Simvol variasiyası 7"
 
 #: src/open-type-layout.h:41
 msgctxt "OpenType layout"
 msgid "Character Variation 8"
-msgstr ""
+msgstr "Simvol variasiyası 8"
 
 #: src/open-type-layout.h:42
 msgctxt "OpenType layout"
 msgid "Character Variation 9"
-msgstr ""
+msgstr "Simvol variasiyası 9"
 
 #: src/open-type-layout.h:43
 msgctxt "OpenType layout"
 msgid "Character Variation 10"
-msgstr ""
+msgstr "Simvol variasiyası 10"
 
 #: src/open-type-layout.h:44
 msgctxt "OpenType layout"
 msgid "Character Variation 11"
-msgstr ""
+msgstr "Simvol variasiyası 11"
 
 #: src/open-type-layout.h:45
 msgctxt "OpenType layout"
 msgid "Character Variation 12"
-msgstr ""
+msgstr "Simvol variasiyası 12"
 
 #: src/open-type-layout.h:46
 msgctxt "OpenType layout"
 msgid "Character Variation 13"
-msgstr ""
+msgstr "Simvol variasiyası 13"
 
 #: src/open-type-layout.h:47
 msgctxt "OpenType layout"
 msgid "Character Variation 14"
-msgstr ""
+msgstr "Simvol variasiyası 14"
 
 #: src/open-type-layout.h:48
 msgctxt "OpenType layout"
 msgid "Character Variation 15"
-msgstr ""
+msgstr "Simvol variasiyası 15"
 
 #: src/open-type-layout.h:49
 msgctxt "OpenType layout"
 msgid "Character Variation 16"
-msgstr ""
+msgstr "Simvol variasiyası 16"
 
 #: src/open-type-layout.h:50
 msgctxt "OpenType layout"
 msgid "Character Variation 17"
-msgstr ""
+msgstr "Simvol variasiyası 17"
 
 #: src/open-type-layout.h:51
 msgctxt "OpenType layout"
 msgid "Character Variation 18"
-msgstr ""
+msgstr "Simvol variasiyası 18"
 
 #: src/open-type-layout.h:52
 msgctxt "OpenType layout"
 msgid "Character Variation 19"
-msgstr ""
+msgstr "Simvol variasiyası 19"
 
 #: src/open-type-layout.h:53
 msgctxt "OpenType layout"
@@ -461,57 +441,57 @@ msgstr "Məsafələr"
 #: src/open-type-layout.h:54
 msgctxt "OpenType layout"
 msgid "Discretionary Ligatures"
-msgstr ""
+msgstr "İstəyə bağlı liqaturalar"
 
 #: src/open-type-layout.h:55
 msgctxt "OpenType layout"
 msgid "Denominators"
-msgstr ""
+msgstr "Məxrəclər"
 
 #: src/open-type-layout.h:56
 msgctxt "OpenType layout"
 msgid "Dotless Forms"
-msgstr ""
+msgstr "Nöqtəsiz formalar"
 
 #: src/open-type-layout.h:57
 msgctxt "OpenType layout"
 msgid "Expert Forms"
-msgstr ""
+msgstr "Ekspert formaları"
 
 #: src/open-type-layout.h:58
 msgctxt "OpenType layout"
 msgid "Final Glyph on Line Alternates"
-msgstr ""
+msgstr "Sətirdə son qlifin alternativləri"
 
 #: src/open-type-layout.h:59
 msgctxt "OpenType layout"
 msgid "Terminal Forms #2"
-msgstr ""
+msgstr "Son formalar 2"
 
 #: src/open-type-layout.h:60
 msgctxt "OpenType layout"
 msgid "Terminal Forms #3"
-msgstr ""
+msgstr "Son formalar 3"
 
 #: src/open-type-layout.h:61
 msgctxt "OpenType layout"
 msgid "Terminal Forms"
-msgstr ""
+msgstr "Son formalar"
 
 #: src/open-type-layout.h:62
 msgctxt "OpenType layout"
 msgid "Flattened accent forms"
-msgstr ""
+msgstr "Yastılaşdırılmış vurğu formaları"
 
 #: src/open-type-layout.h:63
 msgctxt "OpenType layout"
 msgid "Fractions"
-msgstr "Fraksiyalar"
+msgstr "Kəsrlər"
 
 #: src/open-type-layout.h:64
 msgctxt "OpenType layout"
 msgid "Full Widths"
-msgstr ""
+msgstr "Tam enlər"
 
 #: src/open-type-layout.h:65
 msgctxt "OpenType layout"
@@ -526,7 +506,7 @@ msgstr "Halant formaları"
 #: src/open-type-layout.h:67
 msgctxt "OpenType layout"
 msgid "Alternate Half Widths"
-msgstr ""
+msgstr "Alternativ yarım enlər"
 
 #: src/open-type-layout.h:68
 msgctxt "OpenType layout"
@@ -536,12 +516,12 @@ msgstr "Tarixi formalar"
 #: src/open-type-layout.h:69
 msgctxt "OpenType layout"
 msgid "Horizontal Kana Alternates"
-msgstr ""
+msgstr "Üfüqi kana alternativləri"
 
 #: src/open-type-layout.h:70
 msgctxt "OpenType layout"
 msgid "Historical Ligatures"
-msgstr "Tarixi bağlamalar"
+msgstr "Tarixi liqaturalar"
 
 #: src/open-type-layout.h:71
 msgctxt "OpenType layout"
@@ -551,32 +531,32 @@ msgstr "Hanqıl"
 #: src/open-type-layout.h:72
 msgctxt "OpenType layout"
 msgid "Hojo Kanji Forms"
-msgstr "Hojo Kanji formaları"
+msgstr "Hojo kanci formaları"
 
 #: src/open-type-layout.h:73
 msgctxt "OpenType layout"
 msgid "Half Widths"
-msgstr ""
+msgstr "Yarım enlər"
 
 #: src/open-type-layout.h:74
 msgctxt "OpenType layout"
 msgid "Initial Forms"
-msgstr "İlkin formalar"
+msgstr "Başlanğıc formalar"
 
 #: src/open-type-layout.h:75
 msgctxt "OpenType layout"
 msgid "Isolated Forms"
-msgstr "İzolə olunmuş formalar"
+msgstr "Təklənmiş formalar"
 
 #: src/open-type-layout.h:76
 msgctxt "OpenType layout"
 msgid "Italics"
-msgstr "Kursivlər"
+msgstr "Kursiv"
 
 #: src/open-type-layout.h:77
 msgctxt "OpenType layout"
 msgid "Justification Alternates"
-msgstr ""
+msgstr "Düzləndirmə alternativləri"
 
 #: src/open-type-layout.h:78
 msgctxt "OpenType layout"
@@ -606,102 +586,102 @@ msgstr "Kerninq"
 #: src/open-type-layout.h:83
 msgctxt "OpenType layout"
 msgid "Left Bounds"
-msgstr ""
+msgstr "Sol sərhədlər"
 
 #: src/open-type-layout.h:84
 msgctxt "OpenType layout"
 msgid "Standard Ligatures"
-msgstr ""
+msgstr "Standart liqaturalar"
 
 #: src/open-type-layout.h:85
 msgctxt "OpenType layout"
 msgid "Leading Jamo Forms"
-msgstr ""
+msgstr "Başlanğıc camo formaları"
 
 #: src/open-type-layout.h:86
 msgctxt "OpenType layout"
 msgid "Lining Figures"
-msgstr ""
+msgstr "Hündürlüyü bərabər rəqəmlər"
 
 #: src/open-type-layout.h:87
 msgctxt "OpenType layout"
 msgid "Localized Forms"
-msgstr ""
+msgstr "Yerliləşdirilmiş formalar"
 
 #: src/open-type-layout.h:88
 msgctxt "OpenType layout"
 msgid "Left-to-right alternates"
-msgstr ""
+msgstr "Soldan sağa alternativlər"
 
 #: src/open-type-layout.h:89
 msgctxt "OpenType layout"
 msgid "Left-to-right mirrored forms"
-msgstr ""
+msgstr "Soldan sağa güzgülənmiş formalar"
 
 #: src/open-type-layout.h:90
 msgctxt "OpenType layout"
 msgid "Mark Positioning"
-msgstr ""
+msgstr "İşarə yerləşdirməsi"
 
 #: src/open-type-layout.h:91
 msgctxt "OpenType layout"
 msgid "Medial Forms #2"
-msgstr ""
+msgstr "Orta formalar 2"
 
 #: src/open-type-layout.h:92
 msgctxt "OpenType layout"
 msgid "Medial Forms"
-msgstr ""
+msgstr "Orta formalar"
 
 #: src/open-type-layout.h:93
 msgctxt "OpenType layout"
 msgid "Mathematical Greek"
-msgstr ""
+msgstr "Riyazi yunan hərfləri"
 
 #: src/open-type-layout.h:94
 msgctxt "OpenType layout"
 msgid "Mark to Mark Positioning"
-msgstr ""
+msgstr "İşarənin işarəyə görə yerləşdirilməsi"
 
 #: src/open-type-layout.h:95
 msgctxt "OpenType layout"
 msgid "Mark Positioning via Substitution"
-msgstr ""
+msgstr "Əvəzləmə ilə işarə yerləşdirməsi"
 
 #: src/open-type-layout.h:96
 msgctxt "OpenType layout"
 msgid "Alternate Annotation Forms"
-msgstr "Bütün şriftlər"
+msgstr "Alternativ qeyd formaları"
 
 #: src/open-type-layout.h:97
 msgctxt "OpenType layout"
 msgid "NLC Kanji Forms"
-msgstr "NLC Kanci formaları"
+msgstr "NLC kanci formaları"
 
 #: src/open-type-layout.h:98
 msgctxt "OpenType layout"
 msgid "Nukta Forms"
-msgstr ""
+msgstr "Nukta formaları"
 
 #: src/open-type-layout.h:99
 msgctxt "OpenType layout"
 msgid "Numerators"
-msgstr ""
+msgstr "Surətlər"
 
 #: src/open-type-layout.h:100
 msgctxt "OpenType layout"
 msgid "Oldstyle Figures"
-msgstr ""
+msgstr "Köhnə üslublu rəqəmlər"
 
 #: src/open-type-layout.h:101
 msgctxt "OpenType layout"
 msgid "Optical Bounds"
-msgstr ""
+msgstr "Optik sərhədlər"
 
 #: src/open-type-layout.h:102
 msgctxt "OpenType layout"
 msgid "Ordinals"
-msgstr ""
+msgstr "Sıra sayları"
 
 #: src/open-type-layout.h:103
 msgctxt "OpenType layout"
@@ -711,112 +691,112 @@ msgstr "Ornamentlər"
 #: src/open-type-layout.h:104
 msgctxt "OpenType layout"
 msgid "Proportional Alternate Widths"
-msgstr ""
+msgstr "Alternativ mütənasib enlər"
 
 #: src/open-type-layout.h:105
 msgctxt "OpenType layout"
 msgid "Petite Capitals"
-msgstr ""
+msgstr "Kiçik kapitellər"
 
 #: src/open-type-layout.h:106
 msgctxt "OpenType layout"
 msgid "Proportional Kana"
-msgstr ""
+msgstr "Mütənasib kana"
 
 #: src/open-type-layout.h:107
 msgctxt "OpenType layout"
 msgid "Proportional Figures"
-msgstr ""
+msgstr "Mütənasib rəqəmlər"
 
 #: src/open-type-layout.h:108
 msgctxt "OpenType layout"
 msgid "Pre-Base Forms"
-msgstr ""
+msgstr "Əsasdan əvvəlki formalar"
 
 #: src/open-type-layout.h:109
 msgctxt "OpenType layout"
 msgid "Pre-base Substitutions"
-msgstr ""
+msgstr "Əsasdan əvvəlki əvəzləmələr"
 
 #: src/open-type-layout.h:110
 msgctxt "OpenType layout"
 msgid "Post-base Forms"
-msgstr ""
+msgstr "Əsasdan sonrakı formalar"
 
 #: src/open-type-layout.h:111
 msgctxt "OpenType layout"
 msgid "Post-base Substitutions"
-msgstr ""
+msgstr "Əsasdan sonrakı əvəzləmələr"
 
 #: src/open-type-layout.h:112
 msgctxt "OpenType layout"
 msgid "Proportional Widths"
-msgstr ""
+msgstr "Mütənasib enlər"
 
 #: src/open-type-layout.h:113
 msgctxt "OpenType layout"
 msgid "Quarter Widths"
-msgstr ""
+msgstr "Dörddəbir enlər"
 
 #: src/open-type-layout.h:114
 msgctxt "OpenType layout"
 msgid "Randomize"
-msgstr ""
+msgstr "Təsadüfi seçim"
 
 #: src/open-type-layout.h:115
 msgctxt "OpenType layout"
 msgid "Required Contextual Alternates"
-msgstr ""
+msgstr "Məcburi kontekstdən asılı alternativlər"
 
 #: src/open-type-layout.h:116
 msgctxt "OpenType layout"
 msgid "Rakar Forms"
-msgstr ""
+msgstr "Rakar formaları"
 
 #: src/open-type-layout.h:117
 msgctxt "OpenType layout"
 msgid "Required Ligatures"
-msgstr ""
+msgstr "Məcburi liqaturalar"
 
 #: src/open-type-layout.h:118
 msgctxt "OpenType layout"
 msgid "Reph Forms"
-msgstr ""
+msgstr "Reph formaları"
 
 #: src/open-type-layout.h:119
 msgctxt "OpenType layout"
 msgid "Right Bounds"
-msgstr ""
+msgstr "Sağ sərhədlər"
 
 #: src/open-type-layout.h:120
 msgctxt "OpenType layout"
 msgid "Right-to-left alternates"
-msgstr ""
+msgstr "Sağdan sola alternativlər"
 
 #: src/open-type-layout.h:121
 msgctxt "OpenType layout"
 msgid "Right-to-left mirrored forms"
-msgstr ""
+msgstr "Sağdan sola güzgülənmiş formalar"
 
 #: src/open-type-layout.h:122
 msgctxt "OpenType layout"
 msgid "Ruby Notation Forms"
-msgstr ""
+msgstr "Rubi yazısı formaları"
 
 #: src/open-type-layout.h:123
 msgctxt "OpenType layout"
 msgid "Required Variation Alternates"
-msgstr ""
+msgstr "Məcburi variasiya alternativləri"
 
 #: src/open-type-layout.h:124
 msgctxt "OpenType layout"
 msgid "Stylistic Alternates"
-msgstr ""
+msgstr "Üslub alternativləri"
 
 #: src/open-type-layout.h:125
 msgctxt "OpenType layout"
 msgid "Scientific Inferiors"
-msgstr ""
+msgstr "Elmi alt indekslər"
 
 #: src/open-type-layout.h:126
 msgctxt "OpenType layout"
@@ -826,231 +806,224 @@ msgstr "Optik ölçü"
 #: src/open-type-layout.h:127
 msgctxt "OpenType layout"
 msgid "Small Capitals"
-msgstr ""
+msgstr "Kapitellər"
 
 #: src/open-type-layout.h:128
 msgctxt "OpenType layout"
 msgid "Simplified Forms"
-msgstr ""
+msgstr "Sadələşdirilmiş formalar"
 
 #: src/open-type-layout.h:129
 msgctxt "OpenType layout"
 msgid "Stylistic Set 1"
-msgstr ""
+msgstr "Üslub dəsti 1"
 
 #: src/open-type-layout.h:130
 msgctxt "OpenType layout"
 msgid "Stylistic Set 2"
-msgstr ""
+msgstr "Üslub dəsti 2"
 
 #: src/open-type-layout.h:131
 msgctxt "OpenType layout"
 msgid "Stylistic Set 3"
-msgstr ""
+msgstr "Üslub dəsti 3"
 
 #: src/open-type-layout.h:132
 msgctxt "OpenType layout"
 msgid "Stylistic Set 4"
-msgstr ""
+msgstr "Üslub dəsti 4"
 
 #: src/open-type-layout.h:133
 msgctxt "OpenType layout"
 msgid "Stylistic Set 5"
-msgstr ""
+msgstr "Üslub dəsti 5"
 
 #: src/open-type-layout.h:134
 msgctxt "OpenType layout"
 msgid "Stylistic Set 6"
-msgstr ""
+msgstr "Üslub dəsti 6"
 
 #: src/open-type-layout.h:135
 msgctxt "OpenType layout"
 msgid "Stylistic Set 7"
-msgstr ""
+msgstr "Üslub dəsti 7"
 
 #: src/open-type-layout.h:136
 msgctxt "OpenType layout"
 msgid "Stylistic Set 8"
-msgstr ""
+msgstr "Üslub dəsti 8"
 
 #: src/open-type-layout.h:137
 msgctxt "OpenType layout"
 msgid "Stylistic Set 9"
-msgstr ""
+msgstr "Üslub dəsti 9"
 
 #: src/open-type-layout.h:138
 msgctxt "OpenType layout"
 msgid "Stylistic Set 10"
-msgstr ""
+msgstr "Üslub dəsti 10"
 
 #: src/open-type-layout.h:139
 msgctxt "OpenType layout"
 msgid "Stylistic Set 11"
-msgstr ""
+msgstr "Üslub dəsti 11"
 
 #: src/open-type-layout.h:140
 msgctxt "OpenType layout"
 msgid "Stylistic Set 12"
-msgstr ""
+msgstr "Üslub dəsti 12"
 
 #: src/open-type-layout.h:141
 msgctxt "OpenType layout"
 msgid "Stylistic Set 13"
-msgstr ""
+msgstr "Üslub dəsti 13"
 
 #: src/open-type-layout.h:142
 msgctxt "OpenType layout"
 msgid "Stylistic Set 14"
-msgstr ""
+msgstr "Üslub dəsti 14"
 
 #: src/open-type-layout.h:143
 msgctxt "OpenType layout"
 msgid "Stylistic Set 15"
-msgstr ""
+msgstr "Üslub dəsti 15"
 
 #: src/open-type-layout.h:144
 msgctxt "OpenType layout"
 msgid "Stylistic Set 16"
-msgstr ""
+msgstr "Üslub dəsti 16"
 
 #: src/open-type-layout.h:145
 msgctxt "OpenType layout"
 msgid "Stylistic Set 17"
-msgstr ""
+msgstr "Üslub dəsti 17"
 
 #: src/open-type-layout.h:146
 msgctxt "OpenType layout"
 msgid "Stylistic Set 18"
-msgstr ""
+msgstr "Üslub dəsti 18"
 
 #: src/open-type-layout.h:147
 msgctxt "OpenType layout"
 msgid "Stylistic Set 19"
-msgstr ""
+msgstr "Üslub dəsti 19"
 
 #: src/open-type-layout.h:148
 msgctxt "OpenType layout"
 msgid "Stylistic Set 20"
-msgstr ""
+msgstr "Üslub dəsti 20"
 
 #: src/open-type-layout.h:149
 msgctxt "OpenType layout"
 msgid "Math script style alternates"
-msgstr ""
+msgstr "Riyazi yazı üslubu alternativləri"
 
 #: src/open-type-layout.h:150
 msgctxt "OpenType layout"
 msgid "Stretching Glyph Decomposition"
-msgstr ""
+msgstr "Uzanan qlifin parçalanması"
 
 #: src/open-type-layout.h:151
 msgctxt "OpenType layout"
 msgid "Subscript"
-msgstr ""
+msgstr "Alt indeks"
 
 #: src/open-type-layout.h:152
 msgctxt "OpenType layout"
 msgid "Superscript"
-msgstr ""
+msgstr "Üst indeks"
 
 #: src/open-type-layout.h:153
 msgctxt "OpenType layout"
 msgid "Swash"
-msgstr ""
+msgstr "Bəzəkli formalar"
 
 #: src/open-type-layout.h:154
 msgctxt "OpenType layout"
 msgid "Titling"
-msgstr ""
+msgstr "Başlıq formaları"
 
 #: src/open-type-layout.h:155
 msgctxt "OpenType layout"
 msgid "Trailing Jamo Forms"
-msgstr ""
+msgstr "Son camo formaları"
 
 #: src/open-type-layout.h:156
 msgctxt "OpenType layout"
 msgid "Traditional Name Forms"
-msgstr ""
+msgstr "Ənənəvi ad formaları"
 
 #: src/open-type-layout.h:157
 msgctxt "OpenType layout"
 msgid "Tabular Figures"
-msgstr ""
+msgstr "Cədvəl rəqəmləri"
 
 #: src/open-type-layout.h:158
 msgctxt "OpenType layout"
 msgid "Traditional Forms"
-msgstr ""
+msgstr "Ənənəvi formalar"
 
 #: src/open-type-layout.h:159
 msgctxt "OpenType layout"
 msgid "Third Widths"
-msgstr ""
+msgstr "Üçdəbir enlər"
 
 #: src/open-type-layout.h:160
 msgctxt "OpenType layout"
 msgid "Unicase"
-msgstr ""
+msgstr "Tək registr"
 
 #: src/open-type-layout.h:161
 msgctxt "OpenType layout"
 msgid "Alternate Vertical Metrics"
-msgstr ""
+msgstr "Alternativ şaquli ölçülər"
 
 #: src/open-type-layout.h:162
 msgctxt "OpenType layout"
 msgid "Vattu Variants"
-msgstr ""
+msgstr "Vattu variantları"
 
 #: src/open-type-layout.h:163
 msgctxt "OpenType layout"
 msgid "Vertical Writing"
-msgstr ""
+msgstr "Şaquli yazı"
 
 #: src/open-type-layout.h:164
 msgctxt "OpenType layout"
 msgid "Alternate Vertical Half Metrics"
-msgstr ""
+msgstr "Alternativ şaquli yarım ölçülər"
 
 #: src/open-type-layout.h:165
 msgctxt "OpenType layout"
 msgid "Vowel Jamo Forms"
-msgstr ""
+msgstr "Sait camo formaları"
 
 #: src/open-type-layout.h:166
 msgctxt "OpenType layout"
 msgid "Vertical Kana Alternates"
-msgstr ""
+msgstr "Şaquli kana alternativləri"
 
 #: src/open-type-layout.h:167
 msgctxt "OpenType layout"
 msgid "Vertical Kerning"
-msgstr ""
+msgstr "Şaquli kerninq"
 
 #: src/open-type-layout.h:168
 msgctxt "OpenType layout"
 msgid "Proportional Alternate Vertical Metrics"
-msgstr ""
+msgstr "Alternativ mütənasib şaquli ölçülər"
 
 #: src/open-type-layout.h:169
 msgctxt "OpenType layout"
 msgid "Vertical Alternates and Rotation"
-msgstr ""
+msgstr "Şaquli alternativlər və döndərmə"
 
 #: src/open-type-layout.h:170
 msgctxt "OpenType layout"
 msgid "Vertical Alternates for Rotation"
-msgstr ""
+msgstr "Döndərmə üçün şaquli alternativlər"
 
 #: src/open-type-layout.h:171
 msgctxt "OpenType layout"
 msgid "Slashed Zero"
-msgstr ""
-
-#~ msgid "Size:"
-#~ msgstr "Böyüklük:"
-
-#, fuzzy
-#~ msgid "Preview fonts"
-#~ msgstr "_Xassələr"
+msgstr "Xətli sıfır"
