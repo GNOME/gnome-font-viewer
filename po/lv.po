@@ -8,60 +8,66 @@
 # SPDX-FileCopyrightText: 2010, 2011, 2024 Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
 # Rudolfs <rudolfs.mazurs@gmail.com>, 2011.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lv\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-font-viewer/issues"
-"\n"
-"POT-Creation-Date: 2023-07-15 13:26+0000\n"
-"PO-Revision-Date: 2024-02-25 01:25+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-font-viewer/"
+"issues/\n"
+"POT-Creation-Date: 2026-03-14 21:32+0000\n"
+"PO-Revision-Date: 2026-12-28 18:00+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.1\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.font-viewer.appdata.xml.in:6
-#: data/org.gnome.font-viewer.desktop.in.in:3 src/font-view-application.c:124
+#: data/org.gnome.font-viewer.desktop.in.in:2
+#: data/org.gnome.font-viewer.metainfo.xml.in:6 src/font-view-application.c:124
+#: src/font-view-application.c:150
 msgid "Fonts"
 msgstr "Fonti"
 
-#: data/org.gnome.font-viewer.appdata.xml.in:7
-#: data/org.gnome.font-viewer.desktop.in.in:4
+#: data/org.gnome.font-viewer.desktop.in.in:3
+#: data/org.gnome.font-viewer.metainfo.xml.in:7
 msgid "View fonts on your system"
 msgstr "Pārlūkojiet un apskatiet savas sistēmas fontus"
 
-#: data/org.gnome.font-viewer.appdata.xml.in:9
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.font-viewer.desktop.in.in:5
+msgid "fonts;fontface;"
+msgstr "fonti;šrifti;"
+
+#: data/org.gnome.font-viewer.metainfo.xml.in:9
 msgid ""
 "Fonts shows you the fonts installed on your computer for your use as "
 "thumbnails. Selecting any thumbnails shows the full view of how the font "
 "would look under various sizes."
 msgstr ""
-"“Fonti” rāda datorā instalētos fontus kā sīktēlus. Jebkura sīktēla "
+"„Fonti” rāda datorā instalētos fontus kā sīktēlus. Jebkura sīktēla "
 "izvēlēšanās rāda, kā fonts izskatītos dažādos izmēros."
 
-#: data/org.gnome.font-viewer.appdata.xml.in:15
+#: data/org.gnome.font-viewer.metainfo.xml.in:15
 msgid ""
 "Fonts also supports installing new font files downloaded in the .ttf and "
 "other formats. Fonts may be installed only for your use or made available to "
 "all users on the computer."
 msgstr ""
-"“Fonti” arī atbalsta jaunu fontu datņu instalēšanu, kas ir .ttf un citos "
+"„Fonti” arī atbalsta jaunu fontu datņu instalēšanu, kas ir .ttf un citos "
 "formātos. Fontus var instalēt tikai savām vajadzībām vai visiem datora "
 "lietotājiem."
 
-#: data/org.gnome.font-viewer.appdata.xml.in:21 src/font-view-application.c:126
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.font-viewer.metainfo.xml.in:22
+#: data/org.gnome.font-viewer.metainfo.xml.in:24
+#: src/font-view-application.c:126
 msgid "The GNOME Project"
 msgstr "GNOME projekts"
-
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.font-viewer.desktop.in.in:6
-msgid "fonts;fontface;"
-msgstr "fonti;šrifti;"
 
 #: src/font-thumbnailer.c:181
 msgid "Text to thumbnail (default: Aa)"
@@ -83,160 +89,151 @@ msgstr "IZMĒRS"
 msgid "FONT-FILE OUTPUT-FILE"
 msgstr "FONTA-DATNE IZVADES-DATNE"
 
-#: src/font-view-application.c:79 src/font-view-window.c:741
+#: src/font-view-application.c:79 src/font-view-window.c:695
 msgid "Could Not Display Font"
 msgstr "Nevarēja attēlot fontu"
 
 #: src/font-view-application.c:129
 msgid "translator-credits"
-msgstr "Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>"
+msgstr ""
+"Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
+"Rihards Priedītis <rprieditis@gmail.com>"
 
-#: src/font-view-window.c:120
+#: src/font-view-window.c:95
 msgid "Failed"
 msgstr "Neizdevās"
 
-#: src/font-view-window.c:128
+#: src/font-view-window.c:103
 msgid "Installed"
 msgstr "Instalēts"
 
-#: src/font-view-window.c:133
+#: src/font-view-window.c:108
 msgid "Installing"
 msgstr "Instalē"
 
-#: src/font-view-window.c:136
-msgid "Install"
-msgstr "Instalēt"
+#: src/font-view-window.c:111 src/font-view-window.ui:173
+msgid "_Install"
+msgstr "_Instalēt"
 
 #. Translators, this string is used to display information about
 #. * a 'font variation axis'. The %s gets replaced with the name
 #. * of the axis, for example 'Width'. The three %g get replaced
 #. * with the minimum, maximum and default values for the axis.
-#.
-#: src/font-view-window.c:250
+#: src/font-view-window.c:197
 #, c-format
 msgid "%s %g — %g, default %g"
-msgstr "%s %g — %g, noklusējuma %g"
+msgstr "%s %g — %g, noklusējums %g"
 
-#: src/font-view-window.c:305
+#: src/font-view-window.c:252
 #, c-format
 msgid "Instance %d"
 msgstr "Instance %d"
 
 #. Translators, this seperates the list of Layout
 #. * Features.
-#: src/font-view-window.c:343
+#: src/font-view-window.c:290
 msgctxt "OpenType layout"
 msgid ", "
 msgstr ", "
 
-#: src/font-view-window.c:370
+#: src/font-view-window.c:319
 msgid "Name"
 msgstr "Nosaukums"
 
-#: src/font-view-window.c:373
+#: src/font-view-window.c:322
 msgid "Location"
 msgstr "Atrašanās vieta"
 
-#: src/font-view-window.c:376
+#: src/font-view-window.c:325
 msgid "Style"
 msgstr "Stils"
 
-#: src/font-view-window.c:386
+#: src/font-view-window.c:335
 msgid "Type"
 msgstr "Tips"
 
-#: src/font-view-window.c:452 src/font-view-window.c:478
+#: src/font-view-window.c:401 src/font-view-window.c:427
 msgid "Version"
 msgstr "Versija"
 
-#: src/font-view-window.c:456 src/font-view-window.c:483
+#: src/font-view-window.c:405 src/font-view-window.c:432
 msgid "Copyright"
 msgstr "Autortiesības"
 
 # logview/zoom.c:183
-#: src/font-view-window.c:460
+#: src/font-view-window.c:409
 msgid "Description"
 msgstr "Apraksts"
 
-#: src/font-view-window.c:464
+#: src/font-view-window.c:413
 msgid "Manufacturer"
 msgstr "Ražotājs"
 
-#: src/font-view-window.c:468
+#: src/font-view-window.c:417
 msgid "Designer"
 msgstr "Dizaineris"
 
-#: src/font-view-window.c:472
+#: src/font-view-window.c:421
 msgid "License"
 msgstr "Licence"
 
-#: src/font-view-window.c:497
+#: src/font-view-window.c:446
 msgid "Glyph Count"
 msgstr "Glifu skaits"
 
-#: src/font-view-window.c:499
+#: src/font-view-window.c:448
 msgid "Color Glyphs"
 msgstr "Krāsu glifi"
 
-#: src/font-view-window.c:500
+#: src/font-view-window.c:449
 msgid "yes"
 msgstr "jā"
 
-#: src/font-view-window.c:500
+#: src/font-view-window.c:449
 msgid "no"
 msgstr "nē"
 
-#: src/font-view-window.c:504
+#: src/font-view-window.c:453
 msgid "Layout Features"
 msgstr "Izkārtojuma iespējas"
 
-#: src/font-view-window.c:510
+#: src/font-view-window.c:459
 msgid "Variation Axes"
 msgstr "Variāciju asis"
 
-#: src/font-view-window.c:517
+#: src/font-view-window.c:466
 msgid "Named Styles"
 msgstr "Nosauktie stili"
 
-#: src/font-view-window.c:559 src/font-view-window.c:661
+#: src/font-view-window.c:509 src/font-view-window.c:612
 msgid "Could Not Install Font"
 msgstr "Nevarēja instalēt fontu"
 
-#: src/font-view-window.ui:31
+#: src/font-view-window.ui:33
 msgid "All Fonts"
 msgstr "Visi fonti"
 
-#: src/font-view-window.ui:39
-msgid "Search"
-msgstr "Meklēt"
-
-#: src/font-view-window.ui:47
-msgid "About Fonts"
-msgstr "Par fontiem"
-
-#: src/font-view-window.ui:59
+#: src/font-view-window.ui:44
 msgid "Search fonts"
 msgstr "Meklēt fontus"
 
-#: src/font-view-window.ui:182
-#| msgid "Install"
-msgid "_Install"
-msgstr "_Instalēt"
+#: src/font-view-window.ui:54
+msgid "About Fonts"
+msgstr "Par fontiem"
 
-#: src/font-view-window.ui:185
-#| msgid "Install"
+#: src/font-view-window.ui:176
 msgid "Install Font"
 msgstr "Instalēt fontu"
 
-#: src/font-view-window.ui:190
+#: src/font-view-window.ui:181
 msgid "I_nfo"
-msgstr "I_nfo"
+msgstr "I_nformācija"
 
-#: src/font-view-window.ui:192
+#: src/font-view-window.ui:183
 msgid "Font Details"
 msgstr "Informācija par fontu"
 
-#: src/font-view-window.ui:239
+#: src/font-view-window.ui:241
 msgid "_Close"
 msgstr "_Aizvērt"
 
@@ -252,7 +249,7 @@ msgstr "Rādīt lietotnes versiju"
 #: src/open-type-layout.h:13
 msgctxt "OpenType layout"
 msgid "Access All Alternates"
-msgstr "Piekļūt visām alternatīvam"
+msgstr "Piekļūt visām alternatīvām"
 
 #: src/open-type-layout.h:14
 msgctxt "OpenType layout"
@@ -267,7 +264,7 @@ msgstr "Virs bāzes diakritiskās zīmes novietojums"
 #: src/open-type-layout.h:16
 msgctxt "OpenType layout"
 msgid "Above-base Substitutions"
-msgstr "Vis bāzes substitūcija"
+msgstr "Virs bāzes substitūcijas"
 
 #: src/open-type-layout.h:17
 msgctxt "OpenType layout"
@@ -342,7 +339,7 @@ msgstr "Kontekstuālais izdaiļojums"
 #: src/open-type-layout.h:31
 msgctxt "OpenType layout"
 msgid "Cursive Positioning"
-msgstr "Kursīva novietojums"
+msgstr "Kursīvais novietojums"
 
 #: src/open-type-layout.h:32
 msgctxt "OpenType layout"
@@ -477,22 +474,22 @@ msgstr "Ekspertu formas"
 #: src/open-type-layout.h:58
 msgctxt "OpenType layout"
 msgid "Final Glyph on Line Alternates"
-msgstr "Beigu glifi uz līniju alternatīvam"
+msgstr "Rindas beigu glifu alternatīvas"
 
 #: src/open-type-layout.h:59
 msgctxt "OpenType layout"
 msgid "Terminal Forms #2"
-msgstr "Termināļa formas #2"
+msgstr "Beigu formas #2"
 
 #: src/open-type-layout.h:60
 msgctxt "OpenType layout"
 msgid "Terminal Forms #3"
-msgstr "Termināļa formas #3"
+msgstr "Beigu formas #3"
 
 #: src/open-type-layout.h:61
 msgctxt "OpenType layout"
 msgid "Terminal Forms"
-msgstr "Termināļa formas"
+msgstr "Beigu formas"
 
 #: src/open-type-layout.h:62
 msgctxt "OpenType layout"
@@ -512,7 +509,7 @@ msgstr "Pilna platuma"
 #: src/open-type-layout.h:65
 msgctxt "OpenType layout"
 msgid "Half Forms"
-msgstr "Pus formas"
+msgstr "Pusformas"
 
 #: src/open-type-layout.h:66
 msgctxt "OpenType layout"
@@ -522,7 +519,7 @@ msgstr "Halant formas"
 #: src/open-type-layout.h:67
 msgctxt "OpenType layout"
 msgid "Alternate Half Widths"
-msgstr "Alternatīvas pus formas"
+msgstr "Alternatīvi pusplatumi"
 
 #: src/open-type-layout.h:68
 msgctxt "OpenType layout"
@@ -552,7 +549,7 @@ msgstr "Hojo kandži formas"
 #: src/open-type-layout.h:73
 msgctxt "OpenType layout"
 msgid "Half Widths"
-msgstr "Pus platumi"
+msgstr "Pusplatumi"
 
 #: src/open-type-layout.h:74
 msgctxt "OpenType layout"
@@ -567,7 +564,7 @@ msgstr "Izolētās formas"
 #: src/open-type-layout.h:76
 msgctxt "OpenType layout"
 msgid "Italics"
-msgstr "Kursīvi"
+msgstr "Slīpraksts"
 
 #: src/open-type-layout.h:77
 msgctxt "OpenType layout"
@@ -612,12 +609,12 @@ msgstr "Standarta ligatūras"
 #: src/open-type-layout.h:85
 msgctxt "OpenType layout"
 msgid "Leading Jamo Forms"
-msgstr "Vadošās Jamo formas"
+msgstr "Sākuma Jamo formas"
 
 #: src/open-type-layout.h:86
 msgctxt "OpenType layout"
 msgid "Lining Figures"
-msgstr "Līniju figūras"
+msgstr "Rindas cipari"
 
 #: src/open-type-layout.h:87
 msgctxt "OpenType layout"
@@ -627,12 +624,12 @@ msgstr "Lokalizētās formas"
 #: src/open-type-layout.h:88
 msgctxt "OpenType layout"
 msgid "Left-to-right alternates"
-msgstr "“No kreisās uz labo” alternatīvas"
+msgstr "„No kreisās uz labo” alternatīvas"
 
 #: src/open-type-layout.h:89
 msgctxt "OpenType layout"
 msgid "Left-to-right mirrored forms"
-msgstr "“No kreisās uz labo” simetriskās formas"
+msgstr "„No kreisās uz labo” simetriskās formas"
 
 #: src/open-type-layout.h:90
 msgctxt "OpenType layout"
@@ -642,22 +639,22 @@ msgstr "Diakritiskās zīmes novietojums"
 #: src/open-type-layout.h:91
 msgctxt "OpenType layout"
 msgid "Medial Forms #2"
-msgstr "Medicīniskas formas #2"
+msgstr "Vidus formas #2"
 
 #: src/open-type-layout.h:92
 msgctxt "OpenType layout"
 msgid "Medial Forms"
-msgstr "Medicīniskas formas"
+msgstr "Vidus formas"
 
 #: src/open-type-layout.h:93
 msgctxt "OpenType layout"
 msgid "Mathematical Greek"
-msgstr "Matemātiskās grieķu"
+msgstr "Matemātiskie grieķu burti"
 
 #: src/open-type-layout.h:94
 msgctxt "OpenType layout"
 msgid "Mark to Mark Positioning"
-msgstr "Diakritiskā zīme pie diakritiskās zīmes novietojuma"
+msgstr "Diakritiskās zīmes novietojums pie diakritiskās zīmes"
 
 #: src/open-type-layout.h:95
 msgctxt "OpenType layout"
@@ -687,7 +684,7 @@ msgstr "Skaitītāji"
 #: src/open-type-layout.h:100
 msgctxt "OpenType layout"
 msgid "Oldstyle Figures"
-msgstr "Vecā stila figūras"
+msgstr "Vecā stila cipari"
 
 #: src/open-type-layout.h:101
 msgctxt "OpenType layout"
@@ -697,7 +694,7 @@ msgstr "Optiskās robežas"
 #: src/open-type-layout.h:102
 msgctxt "OpenType layout"
 msgid "Ordinals"
-msgstr "Ordināli"
+msgstr "Kārtas skaitļi"
 
 #: src/open-type-layout.h:103
 msgctxt "OpenType layout"
@@ -707,7 +704,7 @@ msgstr "Ornamenti"
 #: src/open-type-layout.h:104
 msgctxt "OpenType layout"
 msgid "Proportional Alternate Widths"
-msgstr "Proporcionālās alternatīvas platumi"
+msgstr "Proporcionālie alternatīvie platumi"
 
 #: src/open-type-layout.h:105
 msgctxt "OpenType layout"
@@ -717,12 +714,12 @@ msgstr "Sīki lielie burti"
 #: src/open-type-layout.h:106
 msgctxt "OpenType layout"
 msgid "Proportional Kana"
-msgstr "Proporcionālais Kana"
+msgstr "Proporcionālā kana"
 
 #: src/open-type-layout.h:107
 msgctxt "OpenType layout"
 msgid "Proportional Figures"
-msgstr "Proporcionālas figūras"
+msgstr "Proporcionālie cipari"
 
 #: src/open-type-layout.h:108
 msgctxt "OpenType layout"
@@ -732,7 +729,7 @@ msgstr "Pirms bāzes formas"
 #: src/open-type-layout.h:109
 msgctxt "OpenType layout"
 msgid "Pre-base Substitutions"
-msgstr "Pirms bāzes substitūcija"
+msgstr "Pirms bāzes substitūcijas"
 
 #: src/open-type-layout.h:110
 msgctxt "OpenType layout"
@@ -742,7 +739,7 @@ msgstr "Pēc bāzes formas"
 #: src/open-type-layout.h:111
 msgctxt "OpenType layout"
 msgid "Post-base Substitutions"
-msgstr "Pēc bāzes substitūcija"
+msgstr "Pēc bāzes substitūcijas"
 
 #: src/open-type-layout.h:112
 msgctxt "OpenType layout"
@@ -752,7 +749,7 @@ msgstr "Proporcionālie platumi"
 #: src/open-type-layout.h:113
 msgctxt "OpenType layout"
 msgid "Quarter Widths"
-msgstr "Ceturdaļ platumi"
+msgstr "Ceturtdaļplatumi"
 
 #: src/open-type-layout.h:114
 msgctxt "OpenType layout"
@@ -787,12 +784,12 @@ msgstr "Labās robežas"
 #: src/open-type-layout.h:120
 msgctxt "OpenType layout"
 msgid "Right-to-left alternates"
-msgstr "“No labās uz kreiso” alternatīvas"
+msgstr "„No labās uz kreiso” alternatīvas"
 
 #: src/open-type-layout.h:121
 msgctxt "OpenType layout"
 msgid "Right-to-left mirrored forms"
-msgstr "“No labās uz kreiso” simetriskās formas"
+msgstr "„No labās uz kreiso” simetriskās formas"
 
 #: src/open-type-layout.h:122
 msgctxt "OpenType layout"
@@ -812,7 +809,7 @@ msgstr "Stilistiskās alternatīvas"
 #: src/open-type-layout.h:125
 msgctxt "OpenType layout"
 msgid "Scientific Inferiors"
-msgstr "Zinātniskie zemākie"
+msgstr "Zinātniskie apakšraksti"
 
 #: src/open-type-layout.h:126
 msgctxt "OpenType layout"
@@ -959,12 +956,12 @@ msgstr "Izdaiļojums"
 #: src/open-type-layout.h:154
 msgctxt "OpenType layout"
 msgid "Titling"
-msgstr "Flīzēšana"
+msgstr "Virsrakstu burti"
 
 #: src/open-type-layout.h:155
 msgctxt "OpenType layout"
 msgid "Trailing Jamo Forms"
-msgstr "Sekojošās Jamo formas"
+msgstr "Beigu Jamo formas"
 
 #: src/open-type-layout.h:156
 msgctxt "OpenType layout"
@@ -974,7 +971,7 @@ msgstr "Tradicionālo vārdu formas"
 #: src/open-type-layout.h:157
 msgctxt "OpenType layout"
 msgid "Tabular Figures"
-msgstr "Tabulāras figūras"
+msgstr "Tabulāri cipari"
 
 #: src/open-type-layout.h:158
 msgctxt "OpenType layout"
@@ -984,7 +981,7 @@ msgstr "Tradicionālās formas"
 #: src/open-type-layout.h:159
 msgctxt "OpenType layout"
 msgid "Third Widths"
-msgstr "Trešais platums"
+msgstr "Trešdaļplatumi"
 
 #: src/open-type-layout.h:160
 msgctxt "OpenType layout"
@@ -999,17 +996,17 @@ msgstr "Alternatīvās vertikālās metrikas"
 #: src/open-type-layout.h:162
 msgctxt "OpenType layout"
 msgid "Vattu Variants"
-msgstr "Vatu variants"
+msgstr "Vattu varianti"
 
 #: src/open-type-layout.h:163
 msgctxt "OpenType layout"
 msgid "Vertical Writing"
-msgstr "Vertikāla rakstīšana"
+msgstr "Vertikāla rakstība"
 
 #: src/open-type-layout.h:164
 msgctxt "OpenType layout"
 msgid "Alternate Vertical Half Metrics"
-msgstr "Alternatīvās vertikālās pus metrikas"
+msgstr "Alternatīvās vertikālās pusmetrikas"
 
 #: src/open-type-layout.h:165
 msgctxt "OpenType layout"
@@ -1045,41 +1042,3 @@ msgstr "Vertikālas alternatīvas rotācijai"
 msgctxt "OpenType layout"
 msgid "Slashed Zero"
 msgstr "Svītrota nulle"
-
-#~ msgid "This font could not be installed."
-#~ msgstr "Šo fontu nevarēja uzinstalēt."
-
-#~ msgid "This font could not be displayed."
-#~ msgstr "Šo fontu nevar parādīt."
-
-#~ msgid "Info"
-#~ msgstr "Informācija"
-
-#~ msgid "Back"
-#~ msgstr "Atpakaļ"
-
-#~ msgid "org.gnome.font-viewer"
-#~ msgstr "org.gnome.font-viewer"
-
-#~ msgid "About"
-#~ msgstr "Par"
-
-#~ msgid "Quit"
-#~ msgstr "Iziet"
-
-#~ msgid "preferences-desktop-font"
-#~ msgstr "preferences-desktop-font"
-
-# logview/logview.c:268
-#~ msgid "Font Viewer"
-#~ msgstr "Fontu pārlūks"
-
-#~ msgid "[FILE...]"
-#~ msgstr "[DATNE...]"
-
-#~ msgid ""
-#~ "Run '%s --help' to see a full list of available command line options."
-#~ msgstr ""
-#~ "Palaidiet “%s --help”, lai redzētu pilnu pieejamo komandrindas opciju "
-#~ "sarakstu."
-
